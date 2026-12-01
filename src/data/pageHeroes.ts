@@ -1,4 +1,4 @@
-// Title text for the top of the Domains page (see components/PageHero.tsx).
+// Title text for the top of the inner pages (see components/PageHero.tsx).
 // Edit the words here; colours are Google blue / red / yellow / green.
 
 import { DOMAIN_COLOR_HEX } from "./domains";
@@ -16,5 +16,17 @@ export const PAGE_HEROES = {
     title: "Our domains",
     subtitle: "Tech, Design, PR & Marketing, Sponsorship & Finance and Documentation. Play with them below, then dive into each one.",
     color: DOMAIN_COLOR_HEX.red,
+  },
+  privacy: {
+    eyebrow: "Your data, explained",
+    title: "Privacy Policy",
+    subtitle: "What this website collects, why we collect it, who can see it and how you can ask us to change or delete it.",
+    color: DOMAIN_COLOR_HEX.blue,
+  },
+  terms: {
+    eyebrow: "The ground rules",
+    title: "Terms of Service",
+    subtitle: "The rules for using the GDG on Campus NMIT website, in plain language.",
+    color: DOMAIN_COLOR_HEX.green,
   },
 } satisfies Record<string, PageHeroCopy>;

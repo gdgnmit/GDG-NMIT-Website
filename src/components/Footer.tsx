@@ -113,18 +113,18 @@ const Footer: React.FC = () => {
               reserved.
             </p>
             <div className="flex gap-4 sm:gap-6 text-xs sm:text-sm">
-              <a
-                href="#"
+              <Link
+                href="/privacy"
                 className="text-gray-600 dark:text-gray-400 hover:text-g-blue dark:hover:text-g-blue transition-colors duration-300"
               >
                 Privacy Policy
-              </a>
-              <a
-                href="#"
+              </Link>
+              <Link
+                href="/terms"
                 className="text-gray-600 dark:text-gray-400 hover:text-g-blue dark:hover:text-g-blue transition-colors duration-300"
               >
                 Terms of Service
-              </a>
+              </Link>
             </div>
           </div>
         </div>
