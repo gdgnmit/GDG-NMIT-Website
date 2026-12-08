@@ -10,7 +10,6 @@ import PageSkeleton from "@/components/PageSkeleton";
 import { useIntroLoader } from "@/lib/useIntroLoader";
 import { LANDING_LOADER_MS } from "@/lib/loaderTiming";
 const UpcomingEvent = dynamic(() => import("@/components/UpcomingEvent"));
-const Popup = dynamic(() => import("@/components/Popup"));
 
 export default function Home() {
   const { loading: isLoading, skeleton } = useIntroLoader(LANDING_LOADER_MS);
@@ -23,7 +22,6 @@ export default function Home() {
         <PageSkeleton />
       ) : (
         <>
-          <Popup />
           <HomePage />
           <WhatWeDo />
           <UpcomingEvent />

@@ -2,7 +2,7 @@ import { pageMetadata } from "@/lib/pageMetadata";
 
 export const metadata = pageMetadata(
   "Upcoming Event",
-  "What's next at GDG on Campus NMIT: dates, venue and how to register.",
+  "Our next event is coming soon. Stay tuned and follow GDG on Campus NMIT for updates.",
   "/upcomingevent"
 );
 

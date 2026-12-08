@@ -34,9 +34,9 @@ const sections: LegalSection[] = [
             collect your name, email address, phone number and message, plus the date and time you sent it.
           </li>
           <li>
-            <strong>Event registration.</strong> The &ldquo;Register&rdquo; button on an event page takes you to a
-            Google Form. Anything you enter there is collected by that form, not by this website, and Google&apos;s
-            terms and privacy policy apply to it. We receive the responses to run the event.
+            <strong>Event registration.</strong> When we run an event, registration may be through a Google Form
+            linked from our website or social pages. Anything you enter there is collected by that form, not by this
+            website, and Google&apos;s terms and privacy policy apply to it. We receive the responses to run the event.
           </li>
           <li>
             <strong>Team and event information.</strong> Our Team page shows members&apos; names, roles, domains,
@@ -89,8 +89,8 @@ const sections: LegalSection[] = [
             your next visit.
           </li>
           <li>
-            <strong>Intro and pop-up flags.</strong> Whether you have already seen the loading intro or an
-            announcement pop-up is saved in session storage, which is cleared when you close the tab.
+            <strong>Intro flag.</strong> Whether you have already seen the loading intro is saved in session storage,
+            which is cleared when you close the tab.
           </li>
           <li>
             <strong>Game score.</strong> If you play the dinosaur game on the Domains page, your high score is saved

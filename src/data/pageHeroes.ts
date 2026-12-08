@@ -17,6 +17,12 @@ export const PAGE_HEROES = {
     subtitle: "Tech, Design, PR & Marketing, Sponsorship & Finance and Documentation. Play with them below, then dive into each one.",
     color: DOMAIN_COLOR_HEX.red,
   },
+  upcoming: {
+    eyebrow: "Something's brewing",
+    title: "Stay tuned",
+    subtitle: "Our next event is being planned. Follow us to be the first to know.",
+    color: DOMAIN_COLOR_HEX.green,
+  },
   privacy: {
     eyebrow: "Your data, explained",
     title: "Privacy Policy",
